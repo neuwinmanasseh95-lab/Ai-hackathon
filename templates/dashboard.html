@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <title>Dashboard</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Club Dashboard</h1>
+    <p>Total Members: {{ total }}</p>
+    <p>Upcoming Renewals: {{ upcoming }}</p>
+    <a href="/members"><button>View Members</button></a>
+    <a href="/renew"><button>Add Member</button></a>
+    <a href="/reminders"><button>Send Reminders</button></a>
+  </div>
+</body>
+</html>

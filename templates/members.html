@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <title>Members</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Club Members</h1>
+    <ul>
+      {% for member in members %}
+        <li>{{ member.name }} - {{ member.email }} - Renewal: {{ member.renewal_date }}</li>
+      {% endfor %}
+    </ul>
+    <a href="/"><button>Back to Dashboard</button></a>
+  </div>
+</body>
+</html>
